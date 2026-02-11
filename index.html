@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>KCT Ré SOP v1.1 — Research and Exploration Cell</title>
+  <meta name="description" content="Kumaraguru College of Technology — Research and Exploration Cell (Ré) Standard Operating Procedure. Interactive view." />
+  <link rel="stylesheet" href="assets/sop.css" />
+</head>
+<body>
+  <a class="skipLink" href="#main">Skip to content</a>
+
+  <header class="appHeader">
+    <button class="iconBtn" id="navToggle" type="button" aria-label="Open menu" aria-controls="sideNav" aria-expanded="false"><span aria-hidden="true">☰</span></button>
+    <div class="brand">
+      <div class="brandTitle">Ré SOP v1.1</div>
+      <div class="brandSubtitle">KCT Research &amp; Exploration Cell</div>
+    </div>
+    <div class="headerActions">
+      <button class="pillBtn" id="printBtn" type="button">Print / PDF</button>
+    </div>
+  </header>
+
+  <div class="layout">
+    <nav class="sideNav" id="sideNav" aria-label="Contents">
+      <div class="navGroup">
+        <div class="navTitle">Contents</div>
+        <div id="tocList"></div>
+      </div>
+      <div class="navGroup">
+        <div class="navTitle">Search</div>
+        <label class="fieldLabel" for="searchInput">Keyword</label>
+        <input id="searchInput" class="input" type="search" placeholder="Smart search (e.g., funding, gate, circle)…" autocomplete="off" />
+        <p id="searchStatus" class="muted" style="margin-top:6px;font-size:12px;"></p>
+      </div>
+      <div class="navGroup">
+        <div class="navTitle">Quick Questions</div>
+        <div id="quickQuestions" class="quickQuestionsList"></div>
+      </div>
+      <div class="navGroup">
+        <button class="btn btnSecondary" type="button" id="expandAll">Expand all</button>
+        <button class="btn btnSecondary" type="button" id="collapseAll">Collapse all</button>
+      </div>
+    </nav>
+
+    <main id="main" class="content" tabindex="-1">
+      <!-- Hero -->
+      <section class="card heroCard" id="top">
+        <h1 class="heroTitle">Kumaraguru College of Technology (KCT)</h1>
+        <p class="heroSubtitle">Research and Exploration Cell (Ré)</p>
+        <p class="heroSubtitle2">Standard Operating Procedure (SOP)</p>
+        <p class="heroTagline">Under RiG | Student-led | Research-first | Audit-ready</p>
+        <p class="muted metaLine">Version 1.0 | Effective: 10 Feb 2026 | Owner: Ré Lead | Authority: RiG Lead</p>
+      </section>
+
+      <!-- Document Control -->
+      <section class="card" id="doc-control">
+        <h2 class="h2">Document Control</h2>
+        <div class="tableWrap">
+          <table class="dataTable">
+            <tbody>
+              <tr><th>Official Name</th><td>Research and Exploration Cell (Ré)</td></tr>
+              <tr><th>Short Name</th><td>Ré</td></tr>
+              <tr><th>Reporting</th><td>Under RiG</td></tr>
+              <tr><th>Scope</th><td>All forum-recognized research/exploration/industrial research activities</td></tr>
+              <tr><th>Target Scale</th><td>≈150 students impacted per year (rolling intake)</td></tr>
+              <tr><th>Core Principle</th><td>Open entry, earned privileges, gated funding and assets</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- 1. Purpose -->
+      <section class="card collapsible collapsed" id="purpose">
+        <h2 class="h2 sectionToggle">1. Purpose and Positioning of Ré</h2>
+        <div class="sectionBody">
+          <p>Ré is a permanent academic structure that fosters, governs, and sustains high-quality research activities among students and faculty. Ré is a governance-and-enablement forum (not a project club), designed to preserve rigor, continuity, and audit-readiness across leadership transitions.</p>
+          <p><strong>Ré priorities:</strong></p>
+          <ul>
+            <li>Quality over quantity</li>
+            <li>Research integrity over visibility</li>
+            <li>Insight generation over speed.</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- 2. Scope -->
+      <section class="card collapsible collapsed" id="scope">
+        <h2 class="h2 sectionToggle">2. Scope and Applicability</h2>
+        <div class="sectionBody">
+          <p>This SOP applies to:</p>
+          <ul>
+            <li>All students participating in Ré-recognized research</li>
+            <li>Faculty members mentoring/advising projects under Ré</li>
+            <li>Research scholars and approved external collaborators (if any)</li>
+          </ul>
+          <p>Excluded: academic coursework projects and informal/unregistered activities.</p>
+        </div>
+      </section>
+
+      <!-- 3. Research Circles -->
+      <section class="card collapsible collapsed" id="circles">
+        <h2 class="h2 sectionToggle">3. Current Research Circles (Domains)</h2>
+        <div class="sectionBody">
+          <p>Ré operates through Research Circles. Current circles include:</p>
+          <ul>
+            <li>Administration and Management Team</li>
+            <li>Automotive Research Circle</li>
+            <li>Bio Science</li>
+            <li>Design Research Circle</li>
+            <li>Environmental Science and Sustainable System</li>
+            <li>Battery Research Circle</li>
+            <li>Education Research Circle</li>
+            <li>Renewable Energy</li>
+            <li>Agricultural Research Circle</li>
+          </ul>
+          <p>Circle summary (current):</p>
+          <div class="tableWrap">
+            <table class="dataTable">
+              <thead><tr><th>Circle</th><th>Focus</th></tr></thead>
+              <tbody>
+                <tr><td>Administration and Management Team</td><td>Operations</td></tr>
+                <tr><td>Automotive Research Circle</td><td>Mobility systems, vehicle tech, validation and testing.</td></tr>
+                <tr><td>Bio Science</td><td>Bio/health applications, diagnostics, bio-signals, biotech solutions.</td></tr>
+                <tr><td>Design Research Circle</td><td>Human-centered design, product design research, UX/ergonomics.</td></tr>
+                <tr><td>Environmental Science and Sustainable System</td><td>Sustainability, environment, circularity, climate-resilience systems.</td></tr>
+                <tr><td>Battery Research Circle</td><td>Energy storage, BMS, testing, cell/pack research and safety.</td></tr>
+                <tr><td>Education Research Circle</td><td>Learning science, ed-tech pilots, pedagogy innovation and measurement.</td></tr>
+                <tr><td>Renewable Energy</td><td>Solar/wind/hybrid systems, power electronics interface, integration.</td></tr>
+                <tr><td>Agricultural Research Circle</td><td>Agri-tech, sensing, automation, yield/soil/water optimization.</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>Each circle anchors inquiry within its domain and guides members through the full research cycle. Circles are dynamic and may be introduced/merged/closed based on mentor availability and institutional priorities.</p>
+          <h3 class="h3">3.1 Creating a New Circle</h3>
+          <p>A new circle proposal must include:</p>
+          <ul>
+            <li>Domain justification and distinction from existing circles</li>
+            <li>Research potential (questions the domain enables) and evidence of sustained inquiry</li>
+            <li>Mentorship &amp; stewardship plan (faculty advisors, interim circle lead)</li>
+            <li>Operational feasibility (expected scale, cadence, alignment to review cycles)</li>
+            <li>Long-term viability and compatibility with Ré's insight-driven emphasis</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- 4. Project Types -->
+      <section class="card collapsible collapsed" id="project-types">
+        <h2 class="h2 sectionToggle">4. Project Types and Output Standards</h2>
+        <div class="sectionBody">
+          <p>All proposals must be tagged as one project type at registration:</p>
+          <p><strong>Type R – Research Project:</strong> Research question → literature → method → micro-validation → paper/tech note/dossier.</p>
+          <p><strong>Type E – Experimental Project:</strong> Prototype → test → iterate → demo outcomes + test logs.</p>
+          <p><strong>Type I – Industrial Research Project:</strong> Industry statement → desk research + market scan → dossier + recommendation → handoff roadmap.</p>
+          <p>Every project must conclude with at least 2 declared outputs (or closure report if stopped):</p>
+          <ul>
+            <li>Paper / Tech Note</li>
+            <li>Prototype Demo + Test Log</li>
+            <li>Industry Research Dossier + Roadmap</li>
+            <li>Closure Report (mandatory if stopped)</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- 5. Governance -->
+      <section class="card collapsible collapsed" id="governance">
+        <h2 class="h2 sectionToggle">5. Governance Structure</h2>
+        <div class="sectionBody">
+          <p>Authority is role-based, not person-based. Ré operates under RiG with academic oversight and review gates.</p>
+          <div class="flowchartWrap">
+            <img src="assets/org-chart.png" alt="Governance and operating structure (lean mentor model)" class="flowchartImg" />
+            <p class="figCaption">Figure: Governance and operating structure (lean mentor model).</p>
+          </div>
+          <h3 class="h3">5.1 Roles and Responsibilities</h3>
+          <div class="tableWrap">
+            <table class="dataTable">
+              <thead><tr><th>Role</th><th>Responsibilities</th></tr></thead>
+              <tbody>
+                <tr><td>RiG Lead</td><td>Policy authority; strategic oversight; approves escalations (P3/capex/sensitive communications).</td></tr>
+                <tr><td>Ré Lead</td><td>SOP owner; chairs review board; approves exceptions; owns asset governance with custodians.</td></tr>
+                <tr><td>Monthly Review Board</td><td>3 faculty + 1 student lead; gate approvals; quality, feasibility and budget sanity.</td></tr>
+                <tr><td>Faculty Mentors (2–3)</td><td>Method guidance; review at Gate 1 &amp; Gate 2; sign-off for research integrity.</td></tr>
+                <tr><td>Ré Administrative Fellow</td><td>Runs day-to-day operations; ensures cadence; coordinates circles and outputs.</td></tr>
+                <tr><td>Circle Leads</td><td>Own circle roadmap and deliverables; ensure weekly cadence and review readiness.</td></tr>
+                <tr><td>Circle Manager</td><td>Attendance, minutes, weekly update tracker, member onboarding in circle.</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. Membership -->
+      <section class="card collapsible collapsed" id="membership">
+        <h2 class="h2 sectionToggle">6. Membership, Intake and Progression</h2>
+        <div class="sectionBody">
+          <p>Entry is open (no minimum bar). Privileges are earned through consistent delivery and documentation discipline.</p>
+          <h3 class="h3">6.1 Member Tiers</h3>
+          <div class="tableWrap tableScroll">
+            <table class="dataTable wideTable">
+              <thead>
+                <tr><th>Year</th><th>Role Title</th><th>Simple Description</th><th>Key Responsibilities</th><th>Privileges</th></tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>1st &amp; 2nd Year</td>
+                  <td>Research Fellow / Administrative Fellow</td>
+                  <td>Entry-level members focused on learning research fundamentals and observing inquiry processes.</td>
+                  <td>• Participate in Research Circles<br>• Assist with literature reading and problem mapping<br>• Support documentation and administrative tasks<br>• Contribute to briefs and exploratory notes</td>
+                  <td>• Circle participation<br>• Access to research orientation and learning activities</td>
+                </tr>
+                <tr>
+                  <td>3rd Year</td>
+                  <td>Circle Lead</td>
+                  <td>Active contributors who take ownership of research tasks and support circle operations.</td>
+                  <td>• Deliver research tasks reliably<br>• Support experiments, prototypes, and validations<br>• Maintain documentation discipline<br>• Assist in coordinating circle activities</td>
+                  <td>• Internal leadership roles<br>• Ownership of research tasks<br>• Participation in funded or validation-stage work</td>
+                </tr>
+                <tr>
+                  <td>4th Year</td>
+                  <td>Circle Mentor</td>
+                  <td>Senior student leaders who guide research rigor and uphold SOPs within circles.</td>
+                  <td>• Mentor junior members<br>• Enforce research process and SOP adherence<br>• Lead reviews and discussions<br>• Support continuation or termination decisions</td>
+                  <td>• Access to funding and shared resources<br>• External representation of Ré<br>• Authority to recommend approvals and role transitions</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <h3 class="h3">6.2 Intake Flow (Rolling)</h3>
+          <ol>
+            <li>Expression of Interest (EOI)</li>
+            <li>Orientation &amp; Research Familiarization</li>
+            <li>Readiness Interaction (mapping interests and capacity)</li>
+            <li>Circle Mapping &amp; Role Allocation (no one enters directly as project lead)</li>
+          </ol>
+          <p>Intake may be temporarily paused if mentor capacity is exceeded. Members may exit and re-enter through reassessment.</p>
+        </div>
+      </section>
+
+      <!-- 7. Operating Workflow -->
+      <section class="card collapsible collapsed" id="workflow">
+        <h2 class="h2 sectionToggle">7. Operating Workflow (Stage-Gate)</h2>
+        <div class="sectionBody">
+          <div class="tableWrap">
+            <table class="dataTable">
+              <thead><tr><th>Gate</th><th>Mandatory artifacts</th></tr></thead>
+              <tbody>
+                <tr><td>Gate 0 – Registration</td><td>Proposal one-pager + project type (R/E/I) + primary circle + team + timeline + mentor mapping; project ID generated.</td></tr>
+                <tr><td>Gate 1 – Quality &amp; Feasibility</td><td>Problem framing + literature/market scan + research plan + risks; approves P1 budgets.</td></tr>
+                <tr><td>Gate 2 – Validation Review</td><td>Evidence/prototype results + test logs + feasibility notes + budget sanity; approves P2/P3; capex routing; industry handoff readiness.</td></tr>
+                <tr><td>Gate 3 – Closure / Publication / Handoff</td><td>Final outputs (min 2) + closure report + repository links + asset return/ownership decision.</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- 8. Funding -->
+      <section class="card collapsible collapsed" id="funding">
+        <h2 class="h2 sectionToggle">8. Funding, Reimbursements, and Asset Governance</h2>
+        <div class="sectionBody">
+          <h3 class="h3">8.1 Funding Bands (Primary Model)</h3>
+          <p>Budgets are need-based, approved by gates, and tied to deliverables.</p>
+          <div class="tableWrap">
+            <table class="dataTable">
+              <thead><tr><th>Band</th><th>Cap</th><th>Examples</th><th>Approval</th></tr></thead>
+              <tbody>
+                <tr><td>P1 – Base</td><td>₹5k–₹15k</td><td>Exploration, consumables, basic registrations</td><td>Gate 1 (Review Board)</td></tr>
+                <tr><td>P2 – Growth</td><td>₹15k–₹1L</td><td>Validation builds, prototype iterations, experiments</td><td>Gate 2 (Review Board)</td></tr>
+                <tr><td>P3 – Scale</td><td>₹1L+</td><td>Strategic projects, high-impact pilots, capex-heavy work</td><td>Gate 2 + RiG escalation</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <h3 class="h3">8.2 Student Stake / Co-Investment (Optional Per Project)</h3>
+          <p>Student stake may be required depending on needs. Stake can be money and/or time effort. Where financial co-investment is used, a shared-commitment model (e.g., up to 20% initial spend) may be applied to enable early micro-validation before larger sanction.</p>
+          <h3 class="h3">8.3 Reimbursements (Pre-Approved Only)</h3>
+          <p>Claims must be filed within 30 days with proof and outcome report. Coverage:</p>
+          <div class="tableWrap">
+            <table class="dataTable">
+              <thead><tr><th>Outcome</th><th>Reimbursement</th></tr></thead>
+              <tbody>
+                <tr><td>Winner / Official Win</td><td>Up to 100% (registration + travel + stay), as applicable</td></tr>
+                <tr><td>AIR Top 5</td><td>75%</td></tr>
+                <tr><td>AIR Top 10</td><td>50%</td></tr>
+                <tr><td>Travel/Stay (general)</td><td>50%</td></tr>
+                <tr><td>Shortlisted / Finalist / Near-miss</td><td>Case-by-case with proof; decision by Ré Lead</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <h3 class="h3">8.4 Capex and Equipment</h3>
+          <p>Capex/multi-usable equipment may be purchased via Department or Ré budget based on reuse value and institutional need. Equipment must be accessed through a booking register (project ID, borrower, dates, condition). Ré and Ré Lead retain ownership governance by default.</p>
+          <p>Damage/loss handling: project budget first; else decision by Ré Lead (negligence vs genuine failure) with incident record.</p>
+        </div>
+      </section>
+
+      <!-- 9. Cadence -->
+      <section class="card collapsible collapsed" id="cadence">
+        <h2 class="h2 sectionToggle">9. Cadence, Reviews and Events</h2>
+        <div class="sectionBody">
+          <p>Cadence keeps Ré active and measurable.</p>
+          <p><strong>Operating cadence:</strong></p>
+          <ul>
+            <li>Weekly: circle sync + progress log</li>
+            <li>Monthly: review board (gate approvals, funding, escalations, dashboard)</li>
+            <li>Quarterly/Semester: showcase (paper/prototype/dossier day)</li>
+          </ul>
+          <h3 class="h3">9.1 Events (Minimum Cadence)</h3>
+          <ul>
+            <li>2 hackathons per year</li>
+            <li>2 conclaves per year</li>
+            <li>Regular coffee table talks (topic pipelines + mentor interactions)</li>
+            <li>Paper presentation sessions and internal demo days</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- 10. Documentation -->
+      <section class="card collapsible collapsed" id="documentation">
+        <h2 class="h2 sectionToggle">10. Documentation, Integrity and Compliance</h2>
+        <div class="sectionBody">
+          <p>Ré operates as an audit-ready academic structure. Documentation is mandatory.</p>
+          <ul>
+            <li>Every project maintains a repository (docs, data, test logs, versions)</li>
+            <li>No plagiarism; authorship and credit recorded</li>
+            <li>External communications follow approval chain (Circle Lead → Student Lead → Mentor → RiG as needed)</li>
+            <li>OD/Attendance is followed as per RiG policy and RiG portal processes</li>
+          </ul>
+          <h3 class="h3">10.1 Member Development Records</h3>
+          <p>Member development is assessed by research maturity (not productivity): depth of thinking, inquiry quality, validation discipline, insight development, and research communication. No numerical ranking.</p>
+        </div>
+      </section>
+
+      <!-- 11. KPI Dashboard -->
+      <section class="card collapsible collapsed" id="kpi">
+        <h2 class="h2 sectionToggle">11. KPI Dashboard (Management View)</h2>
+        <div class="sectionBody">
+          <p>Recommended KPIs to publish monthly:</p>
+          <ul>
+            <li>Papers/tech notes (submitted/published)</li>
+            <li>Prototypes (built/demoed) with test logs</li>
+            <li>Industry research dossiers completed and handoffs executed</li>
+            <li>Funded projects by band (P1/P2/P3) and completion rate</li>
+            <li>Circle health: weekly cadence compliance, output counts, dormancy count</li>
+            <li>Member progression counts (Explorer/Contributor/Core/Lead)</li>
+            <li>Event conversion: attendees → circle joiners → contributors</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- Annexures -->
+      <section class="card collapsible collapsed" id="annexure-a">
+        <h2 class="h2 sectionToggle">Annexure A – Project Proposal One-Pager (Template)</h2>
+        <div class="sectionBody">
+          <ol>
+            <li>Project title</li>
+            <li>Project type (R / E / I)</li>
+            <li>Primary circle + cross-circle (if any)</li>
+            <li>Team members (name, dept, year) + Circle Lead</li>
+            <li>Faculty mentor (if assigned)</li>
+            <li>Problem statement (clear, bounded)</li>
+            <li>Impact plan (who benefits, why it matters)</li>
+            <li>Approach / method / build plan</li>
+            <li>Timeline (weeks) with milestones mapped to Gate 1/2/3</li>
+            <li>Funding band (P1/P2/P3) + budget heads (need-based)</li>
+            <li>Student stake (money/time) if applicable</li>
+            <li>Declared outputs (choose min 2)</li>
+            <li>Risks &amp; mitigations</li>
+            <li>Equipment needs (if any)</li>
+            <li>External event/competition plan (if any, pre-approval required)</li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="card collapsible collapsed" id="annexure-b">
+        <h2 class="h2 sectionToggle">Annexure B – Gate 1 Rubric (Quality &amp; Feasibility)</h2>
+        <div class="sectionBody">
+          <ul>
+            <li>Problem clarity and scope boundaries</li>
+            <li>Evidence quality (literature/market scan)</li>
+            <li>Method plan feasibility and timelines</li>
+            <li>Risk identification and mitigation plan</li>
+            <li>Budget sanity for P1</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="card collapsible collapsed" id="annexure-c">
+        <h2 class="h2 sectionToggle">Annexure C – Gate 2 Rubric (Validation Review)</h2>
+        <div class="sectionBody">
+          <ul>
+            <li>Validation evidence (test logs, results, reproducibility)</li>
+            <li>Feasibility of scaling and next milestones</li>
+            <li>Budget sanity for P2/P3, including capex routing decisions</li>
+            <li>Industry handoff readiness (for Type I)</li>
+            <li>Compliance checks (integrity, documentation completeness)</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="card collapsible collapsed" id="annexure-d">
+        <h2 class="h2 sectionToggle">Annexure D – Closure Report (Template)</h2>
+        <div class="sectionBody">
+          <ul>
+            <li>Final outputs delivered (min 2) + links</li>
+            <li>What worked / what failed (evidence-based)</li>
+            <li>Learnings and future recommendations</li>
+            <li>Budget summary and remaining items</li>
+            <li>Asset return/ownership decision</li>
+            <li>Credits and acknowledgements</li>
+          </ul>
+        </div>
+      </section>
+
+      <footer class="contentFooter muted">
+        <p>KCT Research and Exploration Cell (Ré) SOP · Version 1.0 · Effective 10 Feb 2026 · Owner: Ré Lead · Authority: RiG Lead</p>
+      </footer>
+    </main>
+  </div>
+
+  <script src="assets/sop.js"></script>
+</body>
+</html>
